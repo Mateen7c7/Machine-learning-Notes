@@ -1,0 +1,9 @@
+{
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "Attachments",
+  "smartIndentList": true,
+  "spellcheck": false,
+  "tabSize": 4,
+  "readableLineLength": false,
+  "promptDelete": false
+}
