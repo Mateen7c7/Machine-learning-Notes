@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"8d0235069805d0e9","type":"text","text":"Want data for Scikit Learn","x":-305,"y":-206,"width":325,"height":60},
+		{"id":"597dc7de8382c38e","type":"file","file":"API/1. sklearn.datasets/sklearn_datasets_roadmap.md","x":-342,"y":0,"width":400,"height":100},
+		{"id":"6c93178f52ff3c46","type":"text","text":"Collect Data","x":260,"y":-176,"width":175,"height":60},
+		{"id":"f25868654abafc24","type":"text","text":"Check Data","x":237,"y":-10,"width":250,"height":60},
+		{"id":"a6ad6b21404e953d","x":238,"y":160,"width":250,"height":60,"type":"text","text":"Split Data"},
+		{"id":"220f958d257cb049","x":210,"y":290,"width":305,"height":60,"type":"text","text":"Handle Missing Values"},
+		{"id":"522ed818435c1405","type":"text","text":"Pre Processing","x":262,"y":420,"width":203,"height":60},
+		{"id":"4d7e6bf019e8dcc7","type":"file","file":"API/2. sklearn.preprocessing/0. preprocessing_roadmap.md","x":640,"y":388,"width":400,"height":185},
+		{"id":"99c3867bc4dd69cb","x":-305,"y":290,"width":400,"height":98,"type":"file","file":"API/sklearn.impute/0. impute.md"}
+	],
+	"edges":[
+		{"id":"ea64941e5032a63c","fromNode":"8d0235069805d0e9","fromSide":"bottom","toNode":"597dc7de8382c38e","toSide":"top"},
+		{"id":"888c643e45eec9a0","fromNode":"6c93178f52ff3c46","fromSide":"bottom","toNode":"f25868654abafc24","toSide":"top"},
+		{"id":"523e59c0567da0d1","fromNode":"6c93178f52ff3c46","fromSide":"left","toNode":"8d0235069805d0e9","toSide":"right"},
+		{"id":"4fc278afc33d12e5","fromNode":"522ed818435c1405","fromSide":"right","toNode":"4d7e6bf019e8dcc7","toSide":"left"},
+		{"id":"5720c2aaad36081c","fromNode":"f25868654abafc24","fromSide":"bottom","toNode":"a6ad6b21404e953d","toSide":"top"},
+		{"id":"01d0fe18153ef6ee","fromNode":"a6ad6b21404e953d","fromSide":"bottom","toNode":"220f958d257cb049","toSide":"top"},
+		{"id":"742db8d060d21a85","fromNode":"220f958d257cb049","fromSide":"bottom","toNode":"522ed818435c1405","toSide":"top"},
+		{"id":"da79ce318ab254c4","fromNode":"220f958d257cb049","fromSide":"left","toNode":"99c3867bc4dd69cb","toSide":"right"}
+	]
+}
